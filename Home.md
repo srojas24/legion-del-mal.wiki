@@ -3,3 +3,6 @@
 Algún texto de relleno
 
 ## Subtitulo
+
+
+ir aquí para [el contacto](https://github.com/srojas24/legion-del-mal/wiki/Contact)
